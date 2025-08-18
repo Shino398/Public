@@ -1,0 +1,55 @@
+plotly>=5.0.0
+seaborn>=0.11.0
+wordcloud>=1.8.0
+scikit-learn>=1.0.0
+umap-learn>=0.5.0
+pyclustering>=0.10.0
+pandas>=1.3.0
+numpy>=1.21.0
+matplotlib>=3.5.0
+japanize-matplotlib>=1.1.0
+jupyter>=1.0.0
+ipywidgets>=7.6.0
+tqdm>=4.64.0
+sentence-transformers>=2.2.0
+torch>=1.9.0
+transformers>=4.20.0
+
+# ==========================================
+# SBERT_im_interactive.ipynbの実行手順
+# ==========================================
+
+# 必要なライブラリ：
+# - sentence-transformers: SBERTモデルの使用
+# - torch: PyTorch（SBERTの基盤）
+# - transformers: Hugging Face Transformers
+# - その他: 可視化・分析用ライブラリ
+
+# ==========================================
+# 実行方法
+# ==========================================
+
+# 1. 完全実行（モデル生成から開始）
+#    - ノートブック全体を実行（Cell → Run All）
+#    - SBERTモデルの初期化から始まり、分析まで全て実行
+#    - 初回実行時は日本語SBERTモデルのダウンロードが必要
+
+# 2. 既存モデルを使用する場合（推奨）
+#    - 以下のセルから実行開始：
+#      - 「SBERTInteractiveClusteringAnalyzerの初期化」セル
+#      - 「SBERTモデルでの分析実行」セル
+#    - モデル初期化部分はスキップ
+
+# 必要なファイル：
+# - data/combined_three_data.csv
+# - 初回実行時はインターネット接続が必要（日本語SBERTモデルのダウンロード）
+
+# ==========================================
+# 注意事項
+# ==========================================
+
+# - 初回実行時は日本語SBERTモデル（ku-nlp/deberta-v3-base-japanese）が
+#   自動的にダウンロードされます（約1GB）
+# - インターネット接続が必要です
+# - SBERT分析は計算時間が長くなります
+# - GPUが利用可能な場合は自動的に使用されます 

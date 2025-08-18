@@ -1,0 +1,36 @@
+plotly>=5.0.0
+seaborn>=0.11.0
+wordcloud>=1.8.0
+scikit-learn>=1.0.0
+umap-learn>=0.5.0
+pyclustering>=0.10.0
+pandas>=1.3.0
+numpy>=1.21.0
+matplotlib>=3.5.0
+japanize-matplotlib>=1.1.0
+gensim>=4.0.0
+jupyter>=1.0.0
+ipywidgets>=7.6.0
+tqdm>=4.64.0
+
+# ==========================================
+# 実行手順の説明
+# ==========================================
+
+# Word2Vec_im_interactive.ipynbの実行方法：
+
+# 1. 完全実行（モデル生成から開始）
+#    - ノートブック全体を実行（Cell → Run All）
+#    - モデルの学習から始まり、分析まで全て実行
+
+# 2. 既存モデルを使用する場合（推奨）
+#    - 以下のセルから実行開始：
+#      - 「InteractiveClusteringAnalyzerの初期化」セル
+#      - 「CBOWモデルでの分析実行」セル
+#      - 「Skip-gramモデルでの分析実行」セル
+#    - モデル学習部分はスキップ
+
+# 必要なファイル：
+# - data/combined_three_data.csv
+# - models/word2vec_model_cbow.bin
+# - models/word2vec_model_sg.bin 
